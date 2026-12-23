@@ -1,0 +1,685 @@
+{
+  "company": {
+    "name": "이미지팩토리",
+    "portal_name": "사내포털",
+    "slogan": [
+      "AI 좀 썼을 뿐인데",
+      "마케팅이 쉬워졌어요"
+    ],
+    "brand_color": "#2F4BF5",
+    "logo": {
+      "image": "",
+      "rows": [
+        "#######",
+        "#......",
+        "#.#....",
+        "#..#...",
+        "#...#..",
+        "#....#.",
+        "#.....#"
+      ]
+    }
+  },
+  "server": {
+    "port": 8765,
+    "poll_sec": 30,
+    "busy_sec": 180
+  },
+  "paths": {
+    "claude_home": "~/.claude",
+    "claude_project_dir": "",
+    "docs_root": "./팀문서",
+    "repo_root": "",
+    "lounge_html": "./lounge/index.html"
+  },
+  "screens": {
+    "office": "사무실",
+    "chat": "메신저",
+    "approval": "전자결재",
+    "board": "보드",
+    "notice": "공지사항",
+    "ceo": "대표 말씀",
+    "meet": "회의록",
+    "archive": "자료실",
+    "wiki": "사내 위키",
+    "attend": "출근부",
+    "org": "조직도",
+    "lounge": "사내라운지",
+    "more": "더보기",
+    "sessions": "부서 현황",
+    "onboard": "온보딩",
+    "rules": "사내 규정",
+    "lib": "사내 라이브러리",
+    "docs": "문서"
+  },
+  "ceo": {
+    "label": "대표",
+    "names": [
+      "대표",
+      "대표님",
+      "CEO"
+    ],
+    "accounts": {
+      "instagram": "@imagefactory.songminju",
+      "threads": "@songminju"
+    }
+  },
+  "departments": [
+    {
+      "key": "lead",
+      "name": "제품본부장",
+      "color": "#4F46E5",
+      "icon": "clipboard",
+      "aliases": [
+        "제품본부장",
+        "제품본부",
+        "팀장",
+        "PM"
+      ]
+    },
+    {
+      "key": "plan",
+      "name": "기획팀장",
+      "color": "#D97706",
+      "icon": "bulb",
+      "aliases": [
+        "기획팀장",
+        "기획",
+        "서비스기획"
+      ]
+    },
+    {
+      "key": "be",
+      "name": "백엔드팀장",
+      "color": "#475569",
+      "icon": "gear",
+      "aliases": [
+        "백엔드팀장",
+        "백엔드",
+        "개발"
+      ]
+    },
+    {
+      "key": "fe",
+      "name": "프론트팀장",
+      "color": "#0284C7",
+      "icon": "window",
+      "aliases": [
+        "프론트팀장",
+        "프론트",
+        "프론트엔드"
+      ]
+    },
+    {
+      "key": "design",
+      "name": "디자인팀장",
+      "color": "#DB2777",
+      "icon": "brush",
+      "aliases": [
+        "디자인팀장",
+        "디자인"
+      ]
+    },
+    {
+      "key": "qa",
+      "name": "QA팀장",
+      "color": "#059669",
+      "icon": "search",
+      "aliases": [
+        "QA팀장",
+        "QA"
+      ]
+    },
+    {
+      "key": "engine",
+      "name": "엔진연구팀장",
+      "color": "#7C3AED",
+      "icon": "flask",
+      "aliases": [
+        "엔진연구팀장",
+        "엔진 연구",
+        "엔진"
+      ]
+    },
+    {
+      "key": "dba",
+      "name": "DBA·인프라팀장",
+      "color": "#0891B2",
+      "icon": "database",
+      "aliases": [
+        "DBA·인프라팀장",
+        "DBA",
+        "인프라"
+      ]
+    },
+    {
+      "key": "sec",
+      "name": "보안팀장",
+      "color": "#1E3A8A",
+      "icon": "lock",
+      "aliases": [
+        "보안팀장",
+        "보안"
+      ]
+    },
+    {
+      "key": "ops",
+      "name": "운영팀장",
+      "color": "#E11D48",
+      "icon": "headset",
+      "aliases": [
+        "운영팀장",
+        "운영"
+      ]
+    },
+    {
+      "key": "hr",
+      "name": "경영지원본부장",
+      "color": "#65A30D",
+      "icon": "people",
+      "aliases": [
+        "경영지원본부장",
+        "경영지원",
+        "인사"
+      ]
+    },
+    {
+      "key": "audit",
+      "name": "감사실장",
+      "color": "#B91C1C",
+      "icon": "shield",
+      "aliases": [
+        "감사실장",
+        "감사"
+      ]
+    },
+    {
+      "key": "biz",
+      "name": "사업기획팀장",
+      "color": "#0D9488",
+      "icon": "chart",
+      "aliases": [
+        "사업기획팀장",
+        "사업기획"
+      ]
+    },
+    {
+      "key": "mkt",
+      "name": "마케팅팀장",
+      "color": "#EA580C",
+      "icon": "megaphone",
+      "aliases": [
+        "마케팅팀장",
+        "마케팅",
+        "마케터"
+      ]
+    },
+    {
+      "key": "agency",
+      "name": "대행팀장",
+      "color": "#78716C",
+      "icon": "building",
+      "aliases": [
+        "대행팀장",
+        "대행"
+      ]
+    },
+    {
+      "key": "sales",
+      "name": "영업팀장",
+      "color": "#A16207",
+      "icon": "briefcase",
+      "aliases": [
+        "영업팀장",
+        "영업"
+      ]
+    },
+    {
+      "key": "legal",
+      "name": "법무팀장",
+      "color": "#A21CAF",
+      "icon": "scale",
+      "aliases": [
+        "법무팀장",
+        "법무"
+      ]
+    },
+    {
+      "key": "data",
+      "name": "데이터분석팀장",
+      "color": "#2563EB",
+      "icon": "pie",
+      "aliases": [
+        "데이터분석팀장",
+        "데이터분석"
+      ]
+    }
+  ],
+  "all_words": [
+    "전체",
+    "전원",
+    "전 세션"
+  ],
+  "vendors": [
+    {
+      "key": "coder",
+      "name": "코딩 외주",
+      "color": "#10A37F",
+      "aliases": [
+        "코딩 외주"
+      ],
+      "call": {
+        "cmd": "my-coder",
+        "after": "exec",
+        "dir_flags": [
+          "-C"
+        ],
+        "out_flags": [
+          "-o"
+        ]
+      },
+      "how": "터미널 명령으로 부르는 외주예요",
+      "head": {
+        "icon": "knot"
+      }
+    },
+    {
+      "key": "checker",
+      "name": "검수 외주",
+      "color": "#FFFFFF",
+      "aliases": [
+        "검수 외주"
+      ],
+      "call": {
+        "cmd": "my-checker",
+        "after": "-p",
+        "skip": [
+          "--hub"
+        ],
+        "dir_flags": [
+          "--add-dir"
+        ]
+      },
+      "how": "영상·음성 검수와 긴 자료 요약을 맡는 외주예요",
+      "head": {
+        "icon": "tri"
+      }
+    },
+    {
+      "key": "drawer",
+      "name": "그림 외주",
+      "off": true,
+      "color": "#F59E0B",
+      "aliases": [
+        "그림 외주"
+      ],
+      "call": {
+        "cmd": "my-draw-tool",
+        "after": "--prompt"
+      },
+      "how": "쓰는 도구를 넣고 off를 지우면 책상이 생겨요",
+      "head": {
+        "image": "./icons/그림외주.png"
+      }
+    }
+  ],
+  "org": {
+    "tree": {
+      "name": "대표",
+      "kids": [
+        {
+          "name": "제품본부장",
+          "kids": [
+            {
+              "name": "기획팀장"
+            },
+            {
+              "name": "백엔드팀장"
+            },
+            {
+              "name": "프론트팀장"
+            },
+            {
+              "name": "디자인팀장"
+            },
+            {
+              "name": "QA팀장"
+            },
+            {
+              "name": "엔진연구팀장"
+            },
+            {
+              "name": "DBA·인프라팀장"
+            },
+            {
+              "name": "보안팀장"
+            },
+            {
+              "name": "운영팀장"
+            }
+          ]
+        },
+        {
+          "name": "경영지원본부장",
+          "kids": [
+            {
+              "name": "재무팀장",
+              "plan": "입사 예정"
+            },
+            {
+              "name": "총무팀장",
+              "plan": "입사 예정"
+            }
+          ]
+        },
+        {
+          "name": "감사실장"
+        },
+        {
+          "name": "비서실",
+          "plan": "입사 예정"
+        },
+        {
+          "name": "사업부",
+          "kids": [
+            {
+              "name": "사업기획팀장"
+            },
+            {
+              "name": "마케팅팀장"
+            },
+            {
+              "name": "대행팀장"
+            },
+            {
+              "name": "영업팀장"
+            },
+            {
+              "name": "법무팀장"
+            },
+            {
+              "name": "데이터분석팀장"
+            },
+            {
+              "name": "CS팀장",
+              "plan": "입사 예정"
+            }
+          ]
+        }
+      ]
+    },
+    "extras": [
+      {
+        "label": "각 팀 아래",
+        "text": "팀원 = 그 세션의 서브에이전트"
+      }
+    ],
+    "title_tails": [
+      "본부장",
+      "실장",
+      "팀장",
+      "파트장",
+      "담당자",
+      "담당"
+    ],
+    "ranks": [
+      [
+        "본부장",
+        "본부"
+      ],
+      [
+        "실장",
+        "실"
+      ],
+      [
+        "팀장",
+        "팀"
+      ]
+    ],
+    "title_aliases": {},
+    "team_dirs": {}
+  },
+  "approval": {
+    "line": [
+      "담당",
+      "팀장",
+      "본부장",
+      "대표"
+    ],
+    "doc_prefix": "지시"
+  },
+  "board": {
+    "columns": [
+      "받음",
+      "하는 중",
+      "확인 대기",
+      "완료",
+      "상시 원칙",
+      "기획 중",
+      "분류 안 됨"
+    ],
+    "status_rules": [
+      [
+        "상시 원칙",
+        [
+          "원칙",
+          "전제",
+          "기록"
+        ]
+      ],
+      [
+        "기획 중",
+        [
+          "기획 중",
+          "대표 생각"
+        ]
+      ],
+      [
+        "확인 대기",
+        [
+          "대기",
+          "확인 대기",
+          "대표 확인"
+        ]
+      ],
+      [
+        "완료",
+        [
+          "끝남",
+          "완료",
+          "취소",
+          "종료"
+        ]
+      ],
+      [
+        "하는 중",
+        [
+          "진행",
+          "하는 중",
+          "고치는 중",
+          "작성 중",
+          "일부"
+        ]
+      ],
+      [
+        "받음",
+        [
+          "받음",
+          "계획",
+          "배정",
+          "미정"
+        ]
+      ]
+    ],
+    "principle_prefix": "원칙"
+  },
+  "docs": {
+    "readme": "README.md",
+    "board": "보고/현황판.md",
+    "ledger": "보고/지시사항.md",
+    "role_doc": "운영/역할.md",
+    "glossary": "운영/용어집.md",
+    "workflow": "운영/문서_규칙.md",
+    "notice_dir": "공지/",
+    "meeting_dir": "회의/",
+    "proposal_dir": "보고/제안/",
+    "team_procedure": "업무절차.md",
+    "team_forms_dir": "양식/",
+    "notice_pick": [
+      "운영/용어집.md",
+      "운영/역할.md"
+    ],
+    "head_keys": [
+      "결론",
+      "대표가 정할 것",
+      "상태",
+      "책임자",
+      "출처 확인"
+    ],
+    "state_names": {
+      "초안": "기안",
+      "확인됨": "검토 완료",
+      "확정": "결재 완료",
+      "낡음": "폐기"
+    }
+  },
+  "wiki": {
+    "common_docs": [
+      [
+        "보고/현황판.md",
+        "프로젝트 현황판"
+      ],
+      [
+        "보고/지시사항.md",
+        "대표 지시사항"
+      ]
+    ]
+  },
+  "hide": {
+    "names": [],
+    "client_dir": "고객사",
+    "client_dir_skip": [
+      "양식",
+      "보관함"
+    ],
+    "mask_words": []
+  },
+  "menu": {
+    "order": [
+      "office",
+      "chat",
+      "approval",
+      "board",
+      "notice",
+      "ceo",
+      "meet",
+      "archive",
+      "wiki",
+      "attend",
+      "org",
+      "lounge",
+      "more"
+    ],
+    "more": [
+      "sessions",
+      "onboard",
+      "rules",
+      "lib"
+    ],
+    "hide": [],
+    "labels": {
+      "lounge": "사내라운지"
+    }
+  },
+  "office": {
+    "sign_text": "",
+    "tv": {
+      "sec": 12,
+      "today_title": "오늘의 {company}",
+      "channels": [
+        {
+          "type": "company"
+        },
+        {
+          "type": "today"
+        },
+        {
+          "type": "image",
+          "src": "./tv/회사소개.png",
+          "title": "회사 소개"
+        },
+        {
+          "type": "video",
+          "src": "./tv/회사영상.mp4",
+          "title": "회사 영상"
+        },
+        {
+          "type": "image",
+          "src": "https://example.com/포스터.jpg",
+          "title": "이번 달 포스터"
+        }
+      ]
+    },
+    "server_tv": [
+      {
+        "y": "1950",
+        "k": "turing",
+        "s": "1950년, 기계도 생각할 수 있을까?"
+      },
+      {
+        "y": "1997",
+        "k": "chess",
+        "s": "1997년, 컴퓨터가 체스 세계 챔피언을 이겼어요"
+      },
+      {
+        "y": "2011",
+        "k": "quiz",
+        "s": "2011년, AI가 TV 퀴즈쇼에서 사람 챔피언을 이겼어요"
+      },
+      {
+        "y": "2016",
+        "k": "go",
+        "s": "2016년, 바둑 고수도 놀란 AI의 한 수예요"
+      },
+      {
+        "y": "2020",
+        "k": "fold",
+        "s": "2020년, AI가 단백질 모양을 맞혔어요"
+      },
+      {
+        "y": "2022",
+        "k": "chat",
+        "s": "2022년, 누구나 AI와 대화하기 시작했어요"
+      }
+    ],
+    "rooms": {
+      "ceo": "대표실",
+      "meet": "회의실",
+      "lounge": "휴게실",
+      "sleep": "수면실",
+      "vendor": "파견근무실",
+      "cafe": "카페",
+      "server": "서버실",
+      "meet_small": "소회의실",
+      "info": "안내"
+    },
+    "award": {
+      "title": "이달의 우수사원",
+      "measure": "tokens",
+      "empty": "비어 있어요"
+    }
+  },
+  "lounge": {
+    "name": "사내라운지",
+    "accent": "",
+    "topics": [
+      "연봉·처우",
+      "이직·커리어",
+      "회사생활",
+      "야근·밤샘",
+      "승진·직급",
+      "외주",
+      "자유"
+    ]
+  }
+}

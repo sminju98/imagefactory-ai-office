@@ -1,0 +1,8 @@
+# 회사마다 다른 값이라 올리지 않아요. 함께 올리려면 이 줄을 지워요.
+company.json
+
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+저장본.html
